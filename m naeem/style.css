@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #f5f5f5;
+  }
+  
+  /* Navbar */
+  .navbar {
+    background: #f5f5f5;
+    padding: 18px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+  }
+  
+  /* Logo */
+  .logo {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    gap: 8px;
+   
+   
+  }
+  
+  .logo span {
+    font-size: 20px;
+  }
+  
+  /* Nav Links */
+  .nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 15px;
+    transition: 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #7ed957;
+  }
+  
+  /* Button */
+  .nav-btn {
+    padding: 10px 20px;
+    border: 1.5px solid #111;
+    border-radius: 12px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+  .nav-btn:hover {
+    background: #111;
+    color: #fff;
+  }
+  
+  /* Hamburger */
+  .menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  /* Responsive */
+  @media (max-width: 900px) {
+    .nav-links {
+      position: absolute;
+      top: 70px;
+      right: 0;
+      background: #fff;
+      flex-direction: column;
+      width: 250px;
+      padding: 20px;
+      gap: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      display: none;
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  
+    .menu-toggle {
+      display: block;
+    }
+  
+    .nav-btn {
+      display: none;
+    }
+  }
+  
+ 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background-color: #f5f5f5;
+  }
+  
+  .hero {
+    padding: 60px 20px;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  
+  /* Left Content */
+  .hero-content {
+    flex: 1;
+  }
+  
+  .hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000000;
+    margin-bottom: 20px;
+  }
+  
+  .hero-content p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+    max-width: 500px;
+    line-height: 1.6;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: #111827;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #000;
+  }
+  
+  /* Right Image */
+  .hero-image {
+    flex: 1;
+    text-align: right;
+    
+  }
+  
+  .hero-image img {
+    width: 500px;
+    height: 300px;
+  }
+  
+  /* ========== Responsive ========== */
+  
+  @media (max-width: 992px) {
+    .hero-content h1 {
+      font-size: 38px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .hero-content p {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    .hero-image {
+      text-align: center;
+    }
+  
+    .hero-content h1 {
+      font-size: 32px;
+    }
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #f4f4f4;
+    padding: 40px 20px;
+  }
+  
+  /* Section Title */
+  .services-header {
+    max-width: 1200px;
+    margin: auto;
+    margin-bottom: 40px;
+  }
+  
+  .services-header h2 {
+    display: inline-block;
+    background: #b7f34a;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 22px;
+  }
+  
+  .services-header p {
+    margin-top: 10px;
+    color: #555;
+    max-width: 600px;
+  }
+  
+  /* Cards Container */
+  .services-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  /* Service Card */
+  .service-card {
+    flex: 1 1 48%;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s ease;
+    border: 2px solid #e5e5e5;
+  }
+  
+  .service-card.green {
+    background: #b7f34a;
+  }
+  
+  .service-content h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  
+  .service-content a {
+    text-decoration: none;
+    font-size: 14px;
+    color: black;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .service-content a span {
+    background: black;
+    color: white;
+    border-radius: 50%;
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+  
+  .service-image img {
+    width: 120px;
+    max-width: 100%;
+  }
+  
+  /* Hover Effect */
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .service-card {
+      flex: 1 1 100%;
+      flex-direction: column;
+      text-align: center;
+      gap: 20px;
+    }
+  
+    .service-image img {
+      width: 100px;
+    }
+  }
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body{
+    background:#f5f5f5;
+  }
+  
+  /* Brand Section */
+  .brands {
+    padding: 40px 60px;
+    background: #f5f5f5;
+  }
+  
+  .brands-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  /* Brand Item */
+  .brand {
+    font-size: 22px;
+    font-weight: 600;
+    color: #111;
+    opacity: 0.7;
+    transition: 0.3s;
+    cursor: pointer;
+  }
+  
+  .brand:hover {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  
+  /* Different brand styles */
+  .brand.amazon { font-weight: 700; }
+  .brand.dribbble { font-family: cursive; }
+  .brand.hubspot { font-weight: 700; }
+  .brand.notion { border: 2px solid #111; padding: 3px 8px; border-radius: 6px; }
+  .brand.netflix { font-weight: 800; letter-spacing: 1px; }
+  .brand.zoom { font-weight: 600; }
+  
+  /* Responsive */
+  @media (max-width: 992px){
+    .brands-container{
+      justify-content: center;
+    }
+  }
+  
+  @media (max-width: 600px){
+    .brands {
+      padding: 30px 20px;
+    }
+  
+    .brand {
+      font-size: 18px;
+    }
+  }
